@@ -1,0 +1,6 @@
+test-results
+playwright-report
+node_modules
+.serena
+package-lock.json
+.env

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(which uv:*)",
+      "Bash(ls:*)",
+      "Bash(powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\" 2>&1)",
+      "Bash(claude mcp:*)",
+      "Bash(/c/Users/demir/.local/bin/uv.exe run:*)",
+      "mcp__serena__*",
+      "Bash(playwright-cli:*)",
+      "Bash(mkdir:*)",
+      "Bash(cd:*)",
+      "Bash(npx playwright:*)",
+      "Bash(find:*)"
+    ]
+  }
+}
